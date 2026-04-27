@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/Data-Binary"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Artistic-2.0"
+          }
+        }
+      ],
+      "name": "perl-Data-Binary",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Data-Binary"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.01-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "14a2dfd8c523ee8c9c4913373472bf912dd778b1bad177011afc5d81241d6db3"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "fe627eb64dcba41f4d623fcc3f78af9f343b3950a72e991515695174b9362581"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Data-Binary@0.01-1",
+      "type": "library",
+      "version": "0.01-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "4821a2de10ac7108f4dcb284a71b876981b0cb1ea6c5ed6afb177bf2e7cb8d73"
+        }
+      ],
+      "name": "Data-Binary-0.01.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://cpan.metacpan.org/modules/by-module/Data/Data-Binary-0.01.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "Data-Binary-0.01.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/Data-Binary"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Artistic-2.0"
+          }
+        }
+      ],
+      "name": "perl-Data-Binary",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Data-Binary"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.01-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "14a2dfd8c523ee8c9c4913373472bf912dd778b1bad177011afc5d81241d6db3"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "fe627eb64dcba41f4d623fcc3f78af9f343b3950a72e991515695174b9362581"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Data-Binary@0.01-1",
+      "type": "library",
+      "version": "0.01-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

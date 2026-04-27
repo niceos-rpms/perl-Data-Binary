@@ -1,0 +1,105 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:perl-data-binary:perl-data-binary:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "coreutils",
+      "findutils",
+      "make",
+      "perl",
+      "perl(Encode)",
+      "perl(Exporter)",
+      "perl(ExtUtils::MakeMaker) >= 6.30",
+      "perl(Test::More)",
+      "perl(base)",
+      "perl(strict)",
+      "perl(warnings)"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/perl-Data-Binary@0.01-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "fe627eb64dcba41f4d623fcc3f78af9f343b3950a72e991515695174b9362581",
+  "metadata_format": 2,
+  "package_dir": "perl-Data-Binary",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/perl-Data-Binary.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "Data-Binary-0.01.tar.gz",
+        "gost12": "8c1f95e005db3c44464aef136b52bbb12f3d7e9dfac1ade0971c50d49bea4739",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "Data-Binary-0.01.tar.gz",
+        "remote_url": "https://cpan.metacpan.org/modules/by-module/Data/Data-Binary-0.01.tar.gz",
+        "sha256": "4821a2de10ac7108f4dcb284a71b876981b0cb1ea6c5ed6afb177bf2e7cb8d73",
+        "size": 3419,
+        "token": "https://cpan.metacpan.org/modules/by-module/Data/Data-Binary-0.01.tar.gz",
+        "wanted": "Data-Binary-0.01.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "0.01-1",
+    "gost12": "b113eb67eafd02593168b7aa5f4b259e1eef1970928eebe670f008d1ccc3cfcb",
+    "license": "Artistic-2.0",
+    "name_tag": "perl-Data-Binary",
+    "preprocessed_sha256": "c952403b84ec88dbfbe2247fed0e4f70a992d0fb547ef8c9e2ef9e9dfae5851d",
+    "release": "1",
+    "sha256": "14a2dfd8c523ee8c9c4913373472bf912dd778b1bad177011afc5d81241d6db3",
+    "summary": "Simple detection of binary versus text in strings",
+    "url": "https://metacpan.org/release/Data-Binary",
+    "version": "0.01"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "cpan.metacpan.org",
+      "metacpan.org"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "Data-Binary-0.01.tar.gz",
+      "gost12": "8c1f95e005db3c44464aef136b52bbb12f3d7e9dfac1ade0971c50d49bea4739",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "Data-Binary-0.01.tar.gz",
+      "remote_url": "https://cpan.metacpan.org/modules/by-module/Data/Data-Binary-0.01.tar.gz",
+      "sha256": "4821a2de10ac7108f4dcb284a71b876981b0cb1ea6c5ed6afb177bf2e7cb8d73",
+      "size": 3419,
+      "token": "https://cpan.metacpan.org/modules/by-module/Data/Data-Binary-0.01.tar.gz",
+      "wanted": "Data-Binary-0.01.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "perl-Data-Binary",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "0.01-1",
+    "name": "perl-Data-Binary",
+    "release": "1",
+    "version": "0.01"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "perl-Data-Binary.spec",
+    "gost12": "b113eb67eafd02593168b7aa5f4b259e1eef1970928eebe670f008d1ccc3cfcb",
+    "preprocessed_sha256": "c952403b84ec88dbfbe2247fed0e4f70a992d0fb547ef8c9e2ef9e9dfae5851d",
+    "sha256": "14a2dfd8c523ee8c9c4913373472bf912dd778b1bad177011afc5d81241d6db3"
+  }
+}
